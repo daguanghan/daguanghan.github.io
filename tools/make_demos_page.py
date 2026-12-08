@@ -188,6 +188,7 @@ page = '''<!DOCTYPE html>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="research.html">Research</a></li>
+                <li><a href="digital-reality.html">Digital Reality</a></li>
                 <li><a href="ai-advisory.html">AI &amp; Advisory</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="impact.html">Impact</a></li>

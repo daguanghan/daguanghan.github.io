@@ -164,7 +164,8 @@ def jsonld():
     return json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False, indent=2)
 
 lab = open("tools/demos_lab_section.html", encoding="utf-8").read().strip()
-nav = "".join('<a href="#%s">%s</a>' % (p["id"], e(p["name"])) for p in PROTOS) + '<a href="#lab">Laboratory and testbeds</a>'
+build4d = open("tools/demos_build4d_section.html", encoding="utf-8").read().strip()
+nav = "".join('<a href="#%s">%s</a>' % (p["id"], e(p["name"])) for p in PROTOS) + '<a href="#build-4d">Tower and bridge in 4D</a><a href="#lab">Laboratory and testbeds</a>'
 page = '''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -219,6 +220,7 @@ page = '''<!DOCTYPE html>
 %s
 
         %s
+        %s
     </main>
 
     <footer class="footer">
@@ -230,7 +232,7 @@ page = '''<!DOCTYPE html>
     </footer>
 </body>
 </html>
-''' % ('    <base href="/">\n    <meta name="robots" content="noindex">\n' if DRAFT else '', jsonld().replace("\n", "\n    "), nav, "".join(section(p) for p in PROTOS), lab)
+''' % ('    <base href="/">\n    <meta name="robots" content="noindex">\n' if DRAFT else '', jsonld().replace("\n", "\n    "), nav, "".join(section(p) for p in PROTOS), build4d, lab)
 OUT = "_drafts/demos_v2/demos_preview.html" if DRAFT else "demos.html"
 if DRAFT:
     page = page.replace('href="demos/standfast/', 'href="_drafts/demos_v2/standfast/')

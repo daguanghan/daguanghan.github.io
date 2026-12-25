@@ -204,7 +204,7 @@
             <p class="eyebrow">Research prototypes</p>
             <h1 class="page-title">Two platforms with different jobs, tried on four kinds of asset</h1>
             <p class="page-subtitle">EarthState Twin builds an asset's model, twin and capacity check from its drawings and records, through a conversation. Standfast looks after assets in service: hazard scenarios, collapse margins, strengthening and maintenance priorities. Towers and overhead lines are shown first, and bridges are next. WaterState and FacilityNexus apply the same method to pumping stations and to buildings. In all four, every number comes from a calculation that can be traced to its inputs, and an engineer signs each key step. The AI drafts; engineers decide.</p>
-            <div class="proto-nav"><a href="#earthstate-twin">EarthState Twin</a><a href="#standfast">Standfast</a><a href="#waterstate">WaterState</a><a href="#facilitynexus">FacilityNexus</a><a href="#roadwright">Roadwright</a><a href="#build-4d">Tower and bridge in 4D</a><a href="#lab">Laboratory and testbeds</a></div>
+            <div class="proto-nav"><a href="#two-ways">Two ways in</a><a href="#robot-arm">Robot arm</a><a href="#earthstate-twin">EarthState Twin</a><a href="#standfast">Standfast</a><a href="#waterstate">WaterState</a><a href="#facilitynexus">FacilityNexus</a><a href="#roadwright">Roadwright</a><a href="#costwright">Costwright</a><a href="#drawings">Drawings to BIM</a><a href="#build-4d">Tower and bridge in 4D</a><a href="#lab">Laboratory and testbeds</a></div>
         </div>
     </header>
 
@@ -212,8 +212,39 @@
         <section class="section compact">
             <div class="container">
                 <div class="safe-note">
-                    Everything on this page runs on demo data: synthetic structures, generated scenarios or open datasets, labelled as such. Nothing here is a measurement of a real asset or a design check. I lead this work. The prototypes are presented together as <a href="https://earthstate.co.uk/" rel="noopener">EarthState</a>, a series of research prototypes developed by my research team.
+                    Everything on this page runs on demo data: synthetic structures, generated scenarios or open datasets, labelled as such. The one exception is the drawings-to-BIM section, which shows the drawings and models of two buildings with project and site details removed. Nothing here is a measurement of a real asset or a design check. I lead this work. The prototypes are presented together as <a href="https://earthstate.co.uk/" rel="noopener">EarthState</a>, a series of research prototypes developed by my research team.
                 </div>
+            </div>
+        </section>
+
+        <section class="section compact" id="two-ways">
+            <div class="container">
+                <div class="section-header"><div><p class="kicker">Two ways in</p><h2 class="section-title">Find the work by technical route, or by application</h2><p class="section-subtitle">The same prototypes, arranged two ways. Each stage carries its own status; the stages are not presented as one finished system.</p></div></div>
+                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:1.4rem">
+                    <div class="card">
+                        <p class="kicker">By technical route</p>
+                        <ol style="margin:0.6rem 0 0;padding-left:1.3rem;line-height:1.65">
+                            <li><strong>Point clouds to BIM</strong> &middot; delivered. Parametric BIM reconstructed from laser scans; the published work is on bridges.</li>
+                            <li><strong>Drawings to BIM and analysis models</strong> &middot; delivered. <a href="#drawings">Two buildings</a>, <a href="#build-4d">a tower and a bridge in 4D</a>.</li>
+                            <li><strong>Survey reconciliation to a high-accuracy model</strong> &middot; delivered.</li>
+                            <li><strong>Sensor calibration to a digital twin</strong> &middot; delivered; shown as method. <a href="#earthstate-twin">EarthState Twin</a>, <a href="#standfast">Standfast</a>.</li>
+                            <li><strong>The twin into cost and investment</strong> &middot; research prototypes. <a href="#costwright">Costwright</a>, <a href="#roadwright">Roadwright</a>.</li>
+                            <li><strong>Towards a digital reality model</strong> &middot; research direction: whether a calibrated twin, with enough operating data, would support inference about future states. <a href="digital-reality.html">Digital reality</a>.</li>
+                        </ol>
+                    </div>
+                    <div class="card">
+                        <p class="kicker">By application</p>
+                        <ul style="margin:0.6rem 0 0;padding-left:1.1rem;line-height:1.65">
+                            <li><strong>Design</strong> (stages 1, 2): existing structures surveyed into BIM; drawings developed into component-level models. <a href="#drawings">See</a></li>
+                            <li><strong>Construction</strong> (stages 2, 3): the model drives the programme, quantities follow progress. <a href="#build-4d">See</a></li>
+                            <li><strong>Quality</strong> (stages 2, 3): automated clash checking in the modelling workflow, issue lists back to the design team. <a href="#drawings">See</a></li>
+                            <li><strong>Operations and maintenance</strong> (stages 3, 4): a twin kept calibrated against monitoring. <a href="#earthstate-twin">See</a></li>
+                            <li><strong>Risk in service</strong> (stage 4): storm scenarios, screening and strengthening options on a demonstration line. <a href="#standfast">See</a></li>
+                            <li><strong>Cost and investment</strong> (stage 5, research prototypes): cost plans, cash flow, carbon and work plans on synthetic data. <a href="#costwright">See</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <p style="margin-top:1rem"><a href="https://earthstate.co.uk/explore.html" rel="noopener">The same two ways in on the EarthState site &rarr;</a></p>
             </div>
         </section>
 
@@ -346,6 +377,63 @@
                 </div>
             </div>
         </section>
+        <section class="proto" id="robot-arm">
+            <div class="container">
+                <p class="kicker">New &middot; Robotics</p>
+                <h2 class="proto-name">A six-axis robot arm with a live twin</h2>
+                <p class="proto-case">Laboratory prototype</p>
+                <p>I run a six-axis industrial arm on a real EtherCAT drive at 125 Hz cyclic synchronous position control, with a live 3D twin, a machine-vision camera feed, a safety envelope (motion lock, speed cap, preset safe poses) and a continuous audit log of every trajectory. I am building AI control and multi-view vision on top of it.</p>
+                <div class="proto-more" style="margin-top:1.6rem">
+                    <div class="proto-thumbs"><span class="proto-shot"><img src="images/prototypes/robot-arm-twin.jpg" alt="A live 3D twin of a six-axis industrial robot arm on a bench, with the tool point and its coordinates marked." loading="lazy"></span></div>
+                    <div class="card">
+                        <p class="kicker">Laboratory prototype</p>
+                        <h3>What it is, and what it is not</h3>
+                        <p>The arm, its drive and its twin run in the laboratory. The AI layer is being built now. It has not been used on site.</p>
+                        <div class="tag-row"><span class="tag">Laboratory prototype</span><span class="tag pending">AI control in development</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="proto" id="costwright">
+            <div class="container">
+                <p class="kicker">New &middot; Cost and investment</p>
+                <h2 class="proto-name">Costwright: one building, from its model to its cost</h2>
+                <p class="proto-case">Shown on an open example model of a residential building</p>
+                <p>A research prototype that connects a building model with its cost, cash flow, carbon and changes. The film follows one residential building from four IFC files to its cost: every element counted once and priced into a cost plan, a variation that changes cost, carbon and time together, the programme and the monthly cash flow under the contract terms, embodied carbon from the same quantities, a laser scan checked against the model, and sixty years of running and renewal costs. The last part runs the same program for a project company on a made-up road. The film runs for 4 minutes 42 seconds and plays by itself, on the EarthState site.</p>
+                <div class="proto-more" style="margin-top:1.6rem">
+                    <div class="proto-thumbs"><a class="proto-shot" href="https://earthstate.co.uk/demos/costwright/" rel="noopener"><img src="images/prototypes/costwright-building.jpg" alt="A four-storey residential building model on its site, with its embodied carbon by element group beside it." loading="lazy"><span class="cap">Embodied carbon from the same quantities as the cost. Opens the film.</span></a><a class="proto-shot" href="https://earthstate.co.uk/demos/costwright/" rel="noopener"><img src="images/prototypes/costwright-wall.jpg" alt="One outer wall of the building taken out of the model, with its thickness, area, rate and cost beside it." loading="lazy"><span class="cap">One outer wall: materials and thicknesses from the model, quantity times rate. Opens the film.</span></a></div>
+                    <div class="card">
+                        <p class="kicker">Research prototype &middot; film</p>
+                        <h3>What the film shows, and what it does not</h3>
+                        <p>What is missing is reported as missing: elements without a rate or a carbon factor stay blank, and the total is marked incomplete rather than filled in. The project company part shows payment deductions, debt service and debt cover year by year on a made-up road.</p>
+                        <p><a href="https://earthstate.co.uk/demos/costwright/" rel="noopener">Watch the film</a> &middot; <a href="https://earthstate.co.uk/demos/costwright/3d/" rel="noopener">Open the 3D showcase</a> &middot; <a href="https://earthstate.co.uk/demos/asset-to-investment/" rel="noopener">From asset condition to investment value</a></p>
+                        <div class="tag-row"><span class="tag">Research prototype</span><span class="tag">Open example model</span><span class="tag pending">In development</span></div>
+                        <p class="limits"><strong>Data and limits</strong>Project data are synthetic, rates and factors are invented, and it has not been used on a live project. Example model: BIM4LCA BIM Files &copy; 2024 Nordic Innovation, CC BY-SA 4.0, turned, simplified and coloured for the film.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="proto" id="drawings">
+            <div class="container">
+                <p class="kicker">New &middot; From drawings to BIM</p>
+                <h2 class="proto-name">Two buildings, from drawings to component-level BIM</h2>
+                <p class="proto-case">Shown on an office building and a conference building, with project and site details removed</p>
+                <p>Detailing and BIM modelling of an office building and a conference building from an existing design, with an issue list raised back to the design team. Architecture and public-health (water) only. The drawings and the model come from one data set: every wall, door, room, valve and pipe is a separate element with its size, system and level. Each tour plays by itself with subtitles, can be watched at 1, 2, 4 or 5 times speed, and can be paused to turn, cut and inspect the model, on the EarthState site.</p>
+                <div class="proto-more" style="margin-top:1.6rem">
+                    <div class="proto-thumbs"><a class="proto-shot" href="https://earthstate.co.uk/demos/drawings-to-bim/office/" rel="noopener"><img src="images/prototypes/drawings-office.jpg" alt="A five-storey office building model, shown whole, with a curved entrance ramp in front." loading="lazy"><span class="cap">An office building: five storeys, architecture and plumbing with fire water. Opens the tour.</span></a><a class="proto-shot" href="https://earthstate.co.uk/demos/drawings-to-bim/conference/" rel="noopener"><img src="images/prototypes/drawings-conference.jpg" alt="A two-storey conference building model with roof lights over the main hall." loading="lazy"><span class="cap">A conference building: two storeys around a multi-function hall. Opens the tour.</span></a></div>
+                    <div class="card">
+                        <p class="kicker">Drawings and model &middot; tours</p>
+                        <h3>What the tours show, and what they do not</h3>
+                        <p>Automated clash checking ran as part of the workflow: clashes found were corrected item by item and re-checked to zero, and the checker itself was verified by injecting faults into a copy. The clash results cover architecture and public-health (water) against assumed beams only &mdash; not a full multi-discipline clash coordination.</p>
+                        <div class="tag-row"><span class="tag">Drawings to BIM</span><span class="tag">Component level</span><span class="tag">For viewing</span></div>
+                        <p class="limits"><strong>Data and limits</strong>Detailing and BIM modelling from an existing design by others. The drawings are a submission draft, not reviewed or stamped and not for construction. Shown for viewing only; project and site details are removed.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section class="proto" id="build-4d">
             <div class="container">
                 <p class="kicker">From drawings to the finished structure</p>

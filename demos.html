@@ -380,16 +380,23 @@
         <section class="proto" id="robot-arm">
             <div class="container">
                 <p class="kicker">New &middot; Robotics</p>
-                <h2 class="proto-name">A six-axis robot arm with a live twin</h2>
+                <h2 class="proto-name">A control system for a six-axis robot arm</h2>
                 <p class="proto-case">Laboratory prototype</p>
-                <p>I run a six-axis industrial arm on a real EtherCAT drive at 125 Hz cyclic synchronous position control, with a live 3D twin, a machine-vision camera feed, a safety envelope (motion lock, speed cap, preset safe poses) and a continuous audit log of every trajectory. I am building AI control and multi-view vision on top of it.</p>
+                <p>I developed a web-based control system for an industrial arm. Every motion is first previewed in a live 3D twin and checked against joint limits before the real arm moves. Programs are written either in a motion language or through a Python SDK. Teach/auto interlocks, a 3D safety fence, bus-fault alarms and diagnostics are built in.</p>
+                <video controls preload="none" playsinline poster="images/prototypes/robot-arm-poster.jpg" style="display:block;width:100%;height:auto;border-radius:14px;margin-top:1.6rem"><source src="https://earthstate.co.uk/lab/film/robot-arm.mp4" type="video/mp4"></video>
                 <div class="proto-more" style="margin-top:1.6rem">
-                    <div class="proto-thumbs"><span class="proto-shot"><img src="images/prototypes/robot-arm-twin.jpg" alt="A live 3D twin of a six-axis industrial robot arm on a bench, with the tool point and its coordinates marked." loading="lazy"></span></div>
                     <div class="card">
-                        <p class="kicker">Laboratory prototype</p>
-                        <h3>What it is, and what it is not</h3>
-                        <p>The arm, its drive and its twin run in the laboratory. The AI layer is being built now. It has not been used on site.</p>
-                        <div class="tag-row"><span class="tag">Laboratory prototype</span><span class="tag pending">AI control in development</span></div>
+                        <p class="kicker">Hardware</p>
+                        <h3>From the servo drives up</h3>
+                        <p>I developed the control stack: our own Linux-based controller drives the servos directly over EtherCAT, with the vendor controller reduced to a hardware interface, plus end-effector I/O, a machine-vision camera, and four-point tool and three-point user-frame calibration.</p>
+                        <div class="tag-row"><span class="tag">Laboratory prototype</span><span class="tag">Not used on site</span></div>
+                    </div>
+                    <div class="card">
+                        <p class="kicker">Embodied AI</p>
+                        <h3>In simulation now, real arms next</h3>
+                        <p>In simulation I have developed a three-arm climbing robot for lattice towers, with three gaits, electro-permanent adhesion on wide angle steel, and reachability and passability logged metre by metre. The next step is to train the policy in simulation and deploy it to three physical arms.</p>
+                        <p>A further step is an AI-native control layer, so that a model can drive the joints without passing through layers of vendor software. The current system already has an interface open to that.</p>
+                        <div class="tag-row"><span class="tag">Climbing in simulation only</span><span class="tag pending">AI control layer: next step</span></div>
                     </div>
                 </div>
             </div>

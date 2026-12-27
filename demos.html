@@ -204,7 +204,7 @@
             <p class="eyebrow">Research prototypes</p>
             <h1 class="page-title">Two platforms with different jobs, tried on four kinds of asset</h1>
             <p class="page-subtitle">EarthState Twin builds an asset's model, twin and capacity check from its drawings and records, through a conversation. Standfast looks after assets in service: hazard scenarios, collapse margins, strengthening and maintenance priorities. Towers and overhead lines are shown first, and bridges are next. WaterState and FacilityNexus apply the same method to pumping stations and to buildings. In all four, every number comes from a calculation that can be traced to its inputs, and an engineer signs each key step. The AI drafts; engineers decide.</p>
-            <div class="proto-nav"><a href="#two-ways">Two ways in</a><a href="#robot-arm">Robot arm</a><a href="#earthstate-twin">EarthState Twin</a><a href="#standfast">Standfast</a><a href="#waterstate">WaterState</a><a href="#facilitynexus">FacilityNexus</a><a href="#roadwright">Roadwright</a><a href="#costwright">Costwright</a><a href="#drawings">Drawings to BIM</a><a href="#build-4d">Tower and bridge in 4D</a><a href="#lab">Laboratory and testbeds</a></div>
+            <div class="proto-nav"><a href="#two-ways">Two ways in</a><a href="#tubular-tower">Tubular tower</a><a href="#slope-tower">Tower on a slope</a><a href="#robot-arm">Robot arm</a><a href="#earthstate-twin">EarthState Twin</a><a href="#standfast">Standfast</a><a href="#waterstate">WaterState</a><a href="#facilitynexus">FacilityNexus</a><a href="#roadwright">Roadwright</a><a href="#costwright">Costwright</a><a href="#drawings">Drawings to BIM</a><a href="#build-4d">Tower and bridge in 4D</a><a href="#lab">Laboratory and testbeds</a></div>
         </div>
     </header>
 
@@ -377,6 +377,46 @@
                 </div>
             </div>
         </section>
+        <section class="proto" id="tubular-tower">
+            <div class="container">
+                <p class="kicker">New &middot; Steel structures</p>
+                <h2 class="proto-name">A tubular steel tower, built from the bottom up</h2>
+                <p class="proto-case">Concept design and simulation, on a generic case</p>
+                <p>For a hillside with no road and no room for a crane. The tower is 28.8 m high, and its shaft comes as seven short sections of about two tonnes or less, which a small goods cableway can carry. The head is put together first. A frame then lifts the tower and each new section slides in underneath. The film runs for 2 minutes 56 seconds and plays by itself, on the EarthState site.</p>
+                <div class="proto-more" style="margin-top:1.6rem">
+                    <div class="proto-thumbs"><a class="proto-shot" href="https://earthstate.co.uk/demos/tubular-tower/" rel="noopener"><img src="images/prototypes/tubular-tower-lift.jpg" alt="A slim tubular tower part-way through erection, held by a yellow lifting frame on a hilltop." loading="lazy"><span class="cap">The frame lifts the tower and a new section goes in below. Opens the film.</span></a><a class="proto-shot" href="https://earthstate.co.uk/demos/tubular-tower/" rel="noopener"><img src="images/prototypes/tubular-tower-use.jpg" alt="Bar chart of the share of capacity used by each part of the tower, all below the limit." loading="lazy"><span class="cap">Every part checked under 11 load cases. Opens the results.</span></a></div>
+                    <div class="card">
+                        <p class="kicker">Concept study &middot; film and results</p>
+                        <h3>What the calculations show</h3>
+                        <p>At most 0.82 of capacity is used under 11 load cases. In 840 docking simulations every section seats with an offset up to 9 mm. Over 4,000 runs with hourly wind, the median time on site is 5.6 days. One result went against expectation: the ribs add only 1 to 4% of strength at equal weight, so their job is dents and lifting, not saving steel.</p>
+                        <p><a href="https://earthstate.co.uk/demos/tubular-tower/" rel="noopener">Watch the film and see the results</a></p>
+                        <div class="tag-row"><span class="tag">Concept design</span><span class="tag">Finite element analysis</span><span class="tag pending">Not yet tested at full scale</span></div>
+                        <p class="limits"><strong>Data and limits</strong>Generic design case, for no real tower or site. All figures are calculated. The next step is testing: a ribbed section in bending, the joint under repeated load, and the lifting frame at 1.25 times its working load.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="proto" id="slope-tower">
+            <div class="container">
+                <p class="kicker">New &middot; Slopes and monitoring</p>
+                <h2 class="proto-name">A steel tower on a moving slope</h2>
+                <p class="proto-case">Concept design and simulation, on a generic slope with synthetic data</p>
+                <p>Two legs of a lattice tower stand at the edge of a shallow landslide. The study follows the whole chain: satellite radar to screen, drone laser scans to measure, ground sensors and one warning model, then micropiles, anchors and a steel grillage that people can carry up a hill. The film runs for 4 minutes 20 seconds and plays by itself, on the EarthState site.</p>
+                <div class="proto-more" style="margin-top:1.6rem">
+                    <div class="proto-thumbs"><a class="proto-shot" href="https://earthstate.co.uk/demos/slope-tower/" rel="noopener"><img src="images/prototypes/slope-tower-scan.jpg" alt="A lattice tower at the edge of a slope, with a coloured map of the sliding ground." loading="lazy"><span class="cap">The sliding ground found from two laser scans. Opens the film.</span></a><a class="proto-shot" href="https://earthstate.co.uk/demos/slope-tower/" rel="noopener"><img src="images/prototypes/slope-tower-storm.jpg" alt="Rain and safety factor through a storm, before and after the works." loading="lazy"><span class="cap">The slope through the design storm, before and after. Opens the results.</span></a></div>
+                    <div class="card">
+                        <p class="kicker">Concept study &middot; film and results</p>
+                        <h3>What the calculations show</h3>
+                        <p>Leg bracing reaches its limit at only about 6 mm of settlement. On 1,200 simulated storms the warning model caught 96% of the failures, with a median lead of 8 hours. The works raise the safety factor in the design storm from 1.09 to 1.37. Each method was also tested for what it misses: satellite radar shows a slide this small at about half its true speed.</p>
+                        <p><a href="https://earthstate.co.uk/demos/slope-tower/" rel="noopener">Watch the film and see the results</a></p>
+                        <div class="tag-row"><span class="tag">Concept design</span><span class="tag">Synthetic data</span><span class="tag pending">Not yet tried on a real slope</span></div>
+                        <p class="limits"><strong>Data and limits</strong>Generic slope, generic tower and synthetic data; they stand for no real site. All figures are calculated, and any real slope needs its own investigation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section class="proto" id="robot-arm">
             <div class="container">
                 <p class="kicker">New &middot; Robotics</p>
